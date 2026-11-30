@@ -1,0 +1,56 @@
+{
+    "name": "datomatic/laravel-log-mcp",
+    "description": "Read-only MCP server to let AI assistants safely read and search a Laravel application's logs.",
+    "keywords": ["laravel", "mcp", "logs", "logging", "ai", "claude"],
+    "license": "MIT",
+    "require": {
+        "php": "^8.3",
+        "datomatic/laravel-mcp-support": "^1.0",
+        "illuminate/contracts": "^12.41.1|^13.0",
+        "illuminate/support": "^12.41.1|^13.0",
+        "laravel/mcp": "^1.0",
+        "monolog/monolog": "^3.0"
+    },
+    "require-dev": {
+        "driftingly/rector-laravel": "^2.0",
+        "larastan/larastan": "^3.0",
+        "laravel/pint": "^1.0",
+        "orchestra/testbench": "^10.0|^11.0",
+        "pestphp/pest": "^3.0|^4.0",
+        "rector/rector": "^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Datomatic\\LaravelLogMcp\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Datomatic\\LaravelLogMcp\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Datomatic\\LaravelLogMcp\\LaravelLogMcpServiceProvider"
+            ]
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/pest",
+        "analyse": "vendor/bin/phpstan analyse",
+        "format": "vendor/bin/pint",
+        "lint": "vendor/bin/pint --test",
+        "rector": "vendor/bin/rector process",
+        "rector:dry": "vendor/bin/rector process --dry-run"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true,
+            "php-http/discovery": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
