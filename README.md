@@ -1,4 +1,16 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="branding/logo-dark.jpg">
+    <source media="(prefers-color-scheme: light)" srcset="branding/logo-light.jpg">
+    <img alt="Laravel Log MCP" src="branding/logo-light.jpg">
+  </picture>
+</p>
+
 # Laravel Log MCP
+
+[![Latest Version on Packagist](https://img.shields.io/packagist/v/datomatic/laravel-log-mcp.svg?style=for-the-badge)](https://packagist.org/packages/datomatic/laravel-log-mcp)
+[![GitHub CI Action Status](https://img.shields.io/github/actions/workflow/status/datomatic/laravel-log-mcp/ci.yml?branch=main&label=ci&color=5FE8B3&style=for-the-badge)](https://github.com/datomatic/laravel-log-mcp/actions/workflows/ci.yml)
+[![Total Downloads](https://img.shields.io/packagist/dt/datomatic/laravel-log-mcp.svg?style=for-the-badge)](https://packagist.org/packages/datomatic/laravel-log-mcp)
 
 A read-only [MCP](https://modelcontextprotocol.io) server that lets an AI assistant
 (Claude Code, Cursor, …) read and search your Laravel application's logs — production included —

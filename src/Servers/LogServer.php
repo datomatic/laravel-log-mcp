@@ -12,7 +12,7 @@ use Laravel\Mcp\Server;
 use Laravel\Mcp\Server\Attributes\Version;
 use Laravel\Mcp\Server\Contracts\Transport;
 
-#[Version('0.1.0')]
+#[Version('1.0.0')]
 class LogServer extends Server
 {
     protected array $tools = [

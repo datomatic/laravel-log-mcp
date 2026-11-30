@@ -1,6 +1,7 @@
 * text=auto eol=lf
 
 # Keep the distributed package slim — these never ship via Composer/Packagist.
+/branding          export-ignore
 /tests             export-ignore
 /.github           export-ignore
 /.gitattributes    export-ignore
